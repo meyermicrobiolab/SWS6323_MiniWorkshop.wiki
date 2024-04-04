@@ -1,0 +1,43 @@
+# Welcome to the SWS6323_MiniWorkshop wiki! 
+
+Here is our schedule of activities:
+
+## Day 1 - Setup
+
+To follow along on the practice examples, you will need to install R and R studio. R is a programming environment and R Studio is a GUI (graphic user interface) to make working with R easier. Once you have R and R studio installed, you will need to install several packages for R.
+
+First, you will need to install **devtools**. Using the tools tab in RStudio, open the "Install packages" option. When the new window opens, make sure "Install dependencies" is checked (this will install additional packages required to run the specific package being installed). Type "devtools" into the "Package" blank and click "Install." 
+
+Next you will need to install **BiocManager** (aka Bioconductor) from the RStudio tools tab. Type "BiocManager" into the "Package" blank and click "Install." Check the box to install dependencies.
+
+Once you have devtools and bioconductor installed, you will need to install programs from the R studio console window using the following commands. Be sure to install ALDEx and CoDaSeq in the order listed below.
+
+```
+devtools::install_github("ggloor/ALDEx_bioc")
+devtools::install_github('ggloor/CoDaSeq/CoDaSeq')
+```
+
+```
+BiocManager::install("dada2")
+BiocManager::install("ShortRead")
+BiocManager::install("phyloseq")
+```
+
+
+
+
+
+
+## Day 2 - ASV tables, bar charts, and bubble plots
+
+
+
+## Day 3 - Ordination and PERMANOVA
+
+
+
+## Day 4 - linear mixed effects and dispersion of beta diversity
+
+
+
+## Day 5 - Correlation of microbial communities with continuous variables

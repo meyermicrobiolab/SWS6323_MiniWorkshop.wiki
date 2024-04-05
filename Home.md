@@ -15,7 +15,14 @@ Next you will need to install **BiocManager** (aka Bioconductor) from the RStudi
 Once you have devtools and bioconductor installed, you will need to install programs from the R studio console window using the following commands. Be sure to install ALDEx and CoDaSeq in the order listed below.
 
 ```
-devtools::install_github("ggloor/ALDEx_bioc")
+if (!require("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+
+BiocManager::install("ALDEx2")
+```
+
+
+```
 devtools::install_github('ggloor/CoDaSeq/CoDaSeq')
 ```
 

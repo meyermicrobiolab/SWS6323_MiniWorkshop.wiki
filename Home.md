@@ -30,6 +30,8 @@ ggplot2
 vegan
 
 
+Depending on how much time we have left, we will talk about Rmarkdown versus R scripts, setting up working directory, and introduction to Github desktop.
+
 
 
 ## Day 2 - ASV tables, bar charts, and bubble plots

@@ -22,6 +22,8 @@ BiocManager::install("ALDEx2")
 ```
 
 
+CoDaSeq is having issues....
+
 ```
 devtools::install_github('ggloor/CoDaSeq/CoDaSeq')
 ```

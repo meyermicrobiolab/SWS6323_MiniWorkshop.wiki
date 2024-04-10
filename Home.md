@@ -12,17 +12,8 @@ First, you will need to install **devtools**. Using the tools tab in RStudio, op
 
 Next you will need to install **BiocManager** (aka Bioconductor) from the RStudio tools tab. Type "BiocManager" into the "Package" blank and click "Install." Check the box to install dependencies.
 
-Once you have devtools and bioconductor installed, you will need to install programs from the R studio console window using the following commands. Be sure to install ALDEx and CoDaSeq in the order listed below.
+Once you have devtools and bioconductor installed, you will need to install programs from the R studio console window using the following commands. 
 
-```
-if (!require("BiocManager", quietly = TRUE))
-    install.packages("BiocManager")
-
-BiocManager::install("ALDEx2")
-```
-
-
-CoDaSeq is having issues....
 
 ```
 devtools::install_github('ggloor/CoDaSeq/CoDaSeq')
@@ -30,16 +21,22 @@ devtools::install_github('ggloor/CoDaSeq/CoDaSeq')
 
 ```
 BiocManager::install("dada2")
+```
+```
 BiocManager::install("ShortRead")
+```
+```
 BiocManager::install("phyloseq")
 ```
 
+
 From the RStudio Tools tab, also install the following libraries:
-ggplot2
-vegan
+* ggplot2
+* vegan
 
 
 Depending on how much time we have left, we will talk about Rmarkdown versus R scripts, setting up working directory, and introduction to Github desktop.
+
 
 
 

@@ -21,6 +21,7 @@ devtools::install_github('ggloor/CoDaSeq/CoDaSeq')
 ```
 
 ```
+library(BiocManager)
 BiocManager::install("dada2")
 ```
 ```

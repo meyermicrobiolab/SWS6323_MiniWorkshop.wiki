@@ -16,6 +16,7 @@ Once you have devtools and bioconductor installed, you will need to install prog
 
 
 ```
+library(devtools)
 devtools::install_github('ggloor/CoDaSeq/CoDaSeq')
 ```
 

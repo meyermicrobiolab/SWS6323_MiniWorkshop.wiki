@@ -43,7 +43,11 @@ Depending on how much time we have left, we will talk about Rmarkdown versus R s
 
 
 ## Day 2 - ASV tables, bar charts, and bubble plots
+[One drive folder with sequence dataLinks to an external site.](https://uflorida-my.sharepoint.com/:f:/g/personal/juliemeyer_ufl_edu/EvnSeJzPDoFAv8waQWcFbgQBZj7oQAU5gTfODv4b9GeClw?e=amZhNS)
 
+[workshop repository](https://github.com/meyermicrobiolab/SWS6323_MiniWorkshop/tree/main)
+
+Sequence data can be downloaded to your local computer in two ways. If you are experienced with Github Desktop, you can clone the repository locally to your own computer. Most of you will not be familiar with Github Desktop and can therefore most easily downloaded the sequence data from [this one drive directory](https://uflorida-my.sharepoint.com/personal/juliemeyer_ufl_edu/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fjuliemeyer%5Fufl%5Fedu%2FDocuments%2FMEYER%5FLAB%2FSWS6323%5FMiniWorkshop&view=0). Download the "cutadapt" directory to your local computer. Uncompress the "cutadapt" directory locally after downloading, but do not uncompress the fastq.gz files.
 
 
 ## Day 3 - Ordination and PERMANOVA

@@ -42,7 +42,7 @@ Depending on how much time we have left, we will talk about Rmarkdown versus R s
 
 
 
-## Day 2 - ASV tables, bar charts, and bubble plots
+## Day 2 - Generating an ASV table with DADA2
 [One drive folder with sequence dataLinks to an external site.](https://uflorida-my.sharepoint.com/:f:/g/personal/juliemeyer_ufl_edu/EvnSeJzPDoFAv8waQWcFbgQBZj7oQAU5gTfODv4b9GeClw?e=amZhNS)
 
 [workshop repository](https://github.com/meyermicrobiolab/SWS6323_MiniWorkshop/tree/main)
@@ -52,12 +52,12 @@ Sequence data can be downloaded to your local computer in two ways. If you are e
 [dada2 tutorial](https://benjjneb.github.io/dada2/tutorial_1_8.html)
 
 
-## Day 3 - Ordination and PERMANOVA
+## Day 3 - Exploring data with phyloseq and ordination
 
 
 
-## Day 4 - linear mixed effects and dispersion of beta diversity
+## Day 4 -  PERMANOVA and bar charts
 
 
 
-## Day 5 - Correlation of microbial communities with continuous variables
+## Day 5 - TBD

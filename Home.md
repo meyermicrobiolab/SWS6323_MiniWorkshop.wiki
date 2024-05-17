@@ -20,6 +20,35 @@ library(devtools)
 devtools::install_github('ggloor/CoDaSeq/CoDaSeq')
 ```
 
+> > After updating my version of R and RStudio, I had to re-install all these packages. When I tried to reinstall codaseq, I got the following error in Rstudio:
+
+> > ```
+> > Using GitHub PAT from the git credential store.
+> > Error: Failed to install 'unknown package' from GitHub:
+> >   HTTP error 401.
+> >   Bad credentials
+> >   Rate limit remaining: 55/60
+> >   Rate limit reset at: 2024-05-17 14:29:06 UTC
+> > ```
+
+> > I had to go to my Github account in the website to generate a Personal Access Token (PAT). You do this from the settings, as described here for "[creating a personal access token (classic)](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens)". Copy the new PAT and then insert it between the quotation marks in the following command for the Rstudio console:
+
+> > ```
+> > Sys.setenv(GITHUB_PAT = "your-new-PAT")
+> > ```
+
+> > Then simply retry the installation:
+> > ```
+> > devtools::install_github('ggloor/CoDaSeq/CoDaSeq')
+> > ```
+
+
+
+
+
+
+
+
 ```
 library(BiocManager)
 BiocManager::install("dada2")
